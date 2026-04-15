@@ -1,0 +1,36 @@
+.drag{
+  width: 80px;
+  height: 80px;
+  background-color: #fdc8ff;
+  border: none;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: white;
+  margin: 10px;
+}
+
+.drag.active {
+  cursor: grabbing;
+}
+
+.drop {
+  width: 200px;
+  height: 200px;
+  background-color: #ecf0f1;
+  border: 3px dashed #95a5a6;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px;
+  font-size: 18px;
+  color: #7f8c8d;
+}
+
+.drop.active {
+  background-color: #d5f4e6;
+  border-color: #27ae60;
+}
